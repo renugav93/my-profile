@@ -28,24 +28,6 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
-## Personalise your profile
-
-Open `script.js` and edit the `PROFILE` object near the top:
-
-```js
-const PROFILE = {
-  name: "Your Name",
-  role: "Student",
-  department: "Your Department",
-  college: "Your College / Institution",
-  year: "Your year of study",
-  location: "India",
-  bio: "Write a short introduction about yourself."
-};
-```
-
-You can also replace the circular initial avatar with a real image later.
-
 ## Add a weekly observation
 
 1. Open the website and go to **Journal**.
@@ -57,24 +39,3 @@ You can also replace the circular initial avatar with a real image later.
 7. Commit and push the change to GitHub.
 
 The updated JSON file becomes the published journal data after your GitHub Pages deployment updates.
-
-## Important: how saving works
-
-This starter project is a static website. The add form saves entries in the browser that submitted them; it does **not** directly write to GitHub or a shared server. Other visitors will not automatically see a locally saved entry.
-
-To publish an entry for everyone, export the JSON and update `data/observations.json` in your GitHub repository. For direct online submissions from any device, a backend or hosted database plus appropriate authentication is needed.
-
-## Publish with GitHub Pages
-
-1. Create a GitHub repository.
-2. Upload the contents of this folder (keep `data/observations.json` inside the `data` folder).
-3. In the repository, open **Settings → Pages**.
-4. Choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-5. Wait for the Pages deployment and open the generated site URL.
-
-## Notes
-
-- Search works across title, summary, category and observation text.
-- The newest observations appear first by default.
-- Light/dark preference is saved in the browser.
-- Attachment links should point to a publicly accessible document URL. Do not put private documents on a public website.
